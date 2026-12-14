@@ -4,11 +4,31 @@
 
   <url>
     <loc>https://santodomingoseo.com/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://santodomingoseo.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://santodomingoseo.com/" />
   </url>
 
+<!-- NEW -->
+  <url>
+    <loc>https://santodomingoseo.com/agencia-de-marketing-digital-santo-domingo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://santodomingoseo.com/agente-ia-whatsapp-negocios-santo-domingo/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://santodomingoseo.com/seo-local-santo-domingo-piantini-naco-zona-colonial/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+<!-- /NEW -->
 </urlset>
