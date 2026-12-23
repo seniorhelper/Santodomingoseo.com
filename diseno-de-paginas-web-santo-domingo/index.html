@@ -34,6 +34,7 @@ header.top{position:sticky;top:0;z-index:50;background:#111318;border-bottom:1px
 .hnav a{color:#f0f2f8;text-decoration:none;font-weight:600;font-size:15px}
 .hnav a:hover{color:var(--accent)}
 .hnav a.hcall{background:var(--accent);color:var(--btn);padding:9px 16px;border-radius:10px;font-weight:700;white-space:nowrap}
+.hnav{gap:14px}.hnav a{white-space:nowrap;font-size:14px}.logo{flex-shrink:0}.logo img{width:200px}
 .mm-btn{display:none}.mm-panel{display:none}
 @media (max-width:1120px){.hnav a:not(.hcall){display:none}
  .mm-btn{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;padding:0;background:none;border:0;cursor:pointer;color:#f0f2f8;flex-shrink:0}
@@ -83,7 +84,7 @@ figure.chart .srcline{font-size:13px;color:var(--soft);margin:8px 0 0;line-heigh
 table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
 th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:var(--tint);font-weight:700}tr:last-child td{border-bottom:0}
-@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}}
+@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}td[data-label]::before{content:attr(data-label) ": ";font-weight:700;opacity:.72;font-size:.9em}}
 .note{font-size:14px;color:var(--soft)}
 .callout{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0}
 .qa{border-top:1px solid var(--line);padding-top:2px}
@@ -148,11 +149,11 @@ footer a{color:var(--soft)}
 </div>
 <h2>¿Qué tipo de página necesitas?</h2>
 <div class="tbl"><table><thead><tr><th>Tu caso</th><th>Lo que conviene</th><th>Lo que puedes dejar para después</th></tr></thead><tbody>
-<tr><td>Plomero, salón, taller, colmado grande</td><td>Página corta: servicios, zona, fotos, precios orientativos y WhatsApp</td><td>Blog, tienda en línea</td></tr>
-<tr><td>Clínica, bufete, colegio</td><td>Una página por especialidad o nivel, perfiles del equipo, formulario de cita</td><td>Efectos y videos pesados</td></tr>
-<tr><td>Tienda o distribuidora</td><td>Catálogo con precio, existencia y pago en línea</td><td>App propia</td></tr>
-<tr><td>Negocio de la Zona Colonial</td><td>Español e inglés, cada idioma con su dirección</td><td>Traducir con un botón automático</td></tr>
-<tr><td>Inmobiliaria o constructora</td><td>Ficha por proyecto, planos, ubicación y contacto para la diáspora</td><td>Recorrido 3D, hasta tener las fichas bien</td></tr></tbody></table></div>
+<tr><td>Plomero, salón, taller, colmado grande</td><td data-label="Lo que conviene">Página corta: servicios, zona, fotos, precios orientativos y WhatsApp</td><td data-label="Lo que puedes dejar para después">Blog, tienda en línea</td></tr>
+<tr><td>Clínica, bufete, colegio</td><td data-label="Lo que conviene">Una página por especialidad o nivel, perfiles del equipo, formulario de cita</td><td data-label="Lo que puedes dejar para después">Efectos y videos pesados</td></tr>
+<tr><td>Tienda o distribuidora</td><td data-label="Lo que conviene">Catálogo con precio, existencia y pago en línea</td><td data-label="Lo que puedes dejar para después">App propia</td></tr>
+<tr><td>Negocio de la Zona Colonial</td><td data-label="Lo que conviene">Español e inglés, cada idioma con su dirección</td><td data-label="Lo que puedes dejar para después">Traducir con un botón automático</td></tr>
+<tr><td>Inmobiliaria o constructora</td><td data-label="Lo que conviene">Ficha por proyecto, planos, ubicación y contacto para la diáspora</td><td data-label="Lo que puedes dejar para después">Recorrido 3D, hasta tener las fichas bien</td></tr></tbody></table></div>
 <p>Sobre los dos idiomas: Google recomienda una dirección distinta para cada idioma, en vez de cambiar el texto dentro de la misma página (<a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites" target="_blank" rel="noopener">Google Search Central</a>).</p>
 <h2>¿Cuánto cuesta una página web en Santo Domingo?</h2>
 <p>Depende del número de páginas, de si vendes en línea y de quién escribe los textos y toma las fotos. Pocas empresas publican sus precios. Una referencia dominicana que sí lo hace es Imperio Digital RD, de Puerto Plata: planes de RD$19,999, RD$24,999 y RD$145,000, con hosting y dominio del primer año incluidos (<a href="https://www.imperiodigitalrd.com/blog/seo-local-puerto-plata" target="_blank" rel="noopener">precio publicado por la empresa, consultado en diciembre de 2026</a>; confírmalo antes de decidir). Es una sola empresa, no un promedio del mercado.</p>

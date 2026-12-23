@@ -34,6 +34,7 @@ header.top{position:sticky;top:0;z-index:50;background:#111318;border-bottom:1px
 .hnav a{color:#f0f2f8;text-decoration:none;font-weight:600;font-size:15px}
 .hnav a:hover{color:var(--accent)}
 .hnav a.hcall{background:var(--accent);color:var(--btn);padding:9px 16px;border-radius:10px;font-weight:700;white-space:nowrap}
+.hnav{gap:14px}.hnav a{white-space:nowrap;font-size:14px}.logo{flex-shrink:0}.logo img{width:200px}
 .mm-btn{display:none}.mm-panel{display:none}
 @media (max-width:1120px){.hnav a:not(.hcall){display:none}
  .mm-btn{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;padding:0;background:none;border:0;cursor:pointer;color:#f0f2f8;flex-shrink:0}
@@ -83,7 +84,7 @@ figure.chart .srcline{font-size:13px;color:var(--soft);margin:8px 0 0;line-heigh
 table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
 th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:var(--tint);font-weight:700}tr:last-child td{border-bottom:0}
-@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}}
+@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}td[data-label]::before{content:attr(data-label) ": ";font-weight:700;opacity:.72;font-size:.9em}}
 .note{font-size:14px;color:var(--soft)}
 .callout{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0}
 .qa{border-top:1px solid var(--line);padding-top:2px}
@@ -140,11 +141,11 @@ footer a{color:var(--soft)}
 <h2>Cómo busca un paciente en la capital</h2>
 <p>Casi nadie escribe el nombre de la clínica la primera vez. Escribe el problema, el lugar y el seguro:</p>
 <div class="tbl"><table><thead><tr><th>Lo que escribe</th><th>Lo que quiere saber</th><th>La página que lo contesta</th></tr></thead><tbody>
-<tr><td>“dentista en Naco”</td><td>Si está cerca, si tiene parqueo y qué dicen otros</td><td>Perfil de Google de esa sede y página de la sede</td></tr>
-<tr><td>“cuánto cuesta un implante dental”</td><td>Un rango, qué incluye y si hay financiamiento</td><td>Página de implantes con lo que hace variar el precio</td></tr>
-<tr><td>“pediatra que acepte SeNaSa”</td><td>Si toman su ARS y su plan</td><td>Lista de seguros por médico, con fecha de actualización</td></tr>
-<tr><td>“sonografía hoy”</td><td>Horario, preparación y costo de la diferencia</td><td>Página del estudio, con WhatsApp para la cita</td></tr>
-<tr><td>“dental implants Santo Domingo”</td><td>Precio en dólares, días necesarios, quién lo atiende</td><td>Página en inglés, escrita aparte</td></tr></tbody></table></div>
+<tr><td>“dentista en Naco”</td><td data-label="Lo que quiere saber">Si está cerca, si tiene parqueo y qué dicen otros</td><td data-label="La página que lo contesta">Perfil de Google de esa sede y página de la sede</td></tr>
+<tr><td>“cuánto cuesta un implante dental”</td><td data-label="Lo que quiere saber">Un rango, qué incluye y si hay financiamiento</td><td data-label="La página que lo contesta">Página de implantes con lo que hace variar el precio</td></tr>
+<tr><td>“pediatra que acepte SeNaSa”</td><td data-label="Lo que quiere saber">Si toman su ARS y su plan</td><td data-label="La página que lo contesta">Lista de seguros por médico, con fecha de actualización</td></tr>
+<tr><td>“sonografía hoy”</td><td data-label="Lo que quiere saber">Horario, preparación y costo de la diferencia</td><td data-label="La página que lo contesta">Página del estudio, con WhatsApp para la cita</td></tr>
+<tr><td>“dental implants Santo Domingo”</td><td data-label="Lo que quiere saber">Precio en dólares, días necesarios, quién lo atiende</td><td data-label="La página que lo contesta">Página en inglés, escrita aparte</td></tr></tbody></table></div>
 <h2>Las cinco piezas que llenan la agenda</h2>
 <h3>1. Un Perfil de Google por sede, sin inventos</h3>
 <p>Usa el nombre real, tal como está en el letrero. Meter “el mejor dentista de Piantini” en el nombre puede llevar a que Google suspenda el perfil (<a href="https://support.google.com/business/answer/3038177?hl=es-419" target="_blank" rel="noopener">normas de Google</a>). Si varios médicos atienden al público con agenda propia, revisa las normas antes de abrir un perfil por cada uno.</p>

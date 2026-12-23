@@ -34,6 +34,7 @@ header.top{position:sticky;top:0;z-index:50;background:#111318;border-bottom:1px
 .hnav a{color:#f0f2f8;text-decoration:none;font-weight:600;font-size:15px}
 .hnav a:hover{color:var(--accent)}
 .hnav a.hcall{background:var(--accent);color:var(--btn);padding:9px 16px;border-radius:10px;font-weight:700;white-space:nowrap}
+.hnav{gap:14px}.hnav a{white-space:nowrap;font-size:14px}.logo{flex-shrink:0}.logo img{width:200px}
 .mm-btn{display:none}.mm-panel{display:none}
 @media (max-width:1120px){.hnav a:not(.hcall){display:none}
  .mm-btn{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:44px;height:44px;padding:0;background:none;border:0;cursor:pointer;color:#f0f2f8;flex-shrink:0}
@@ -83,7 +84,7 @@ figure.chart .srcline{font-size:13px;color:var(--soft);margin:8px 0 0;line-heigh
 table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
 th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);vertical-align:top}
 th{background:var(--tint);font-weight:700}tr:last-child td{border-bottom:0}
-@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}}
+@media(max-width:600px){.tbl{overflow:visible}table{min-width:0}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}tr:last-child{border-bottom:0}td{display:block;border:0;padding:2px 14px}td:first-child{font-weight:700}td[data-label]::before{content:attr(data-label) ": ";font-weight:700;opacity:.72;font-size:.9em}}
 .note{font-size:14px;color:var(--soft)}
 .callout{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:22px 0}
 .qa{border-top:1px solid var(--line);padding-top:2px}
@@ -142,10 +143,10 @@ footer a{color:var(--soft)}
 <li>Busca tu <strong>servicio y tu sector</strong>: “ferretería en Villa Mella”.</li>
 <li>Pídele a alguien que esté cerca del local que haga lo mismo.</li></ol>
 <div class="tbl"><table><thead><tr><th>Lo que pasó</th><th>Lo que significa</th><th>Ve a</th></tr></thead><tbody>
-<tr><td>No sale ni con el nombre</td><td>Hay un problema con el perfil</td><td>Causas 1 a 4</td></tr>
-<tr><td>Sale con el nombre, pero con datos equivocados</td><td>Duplicado o información vieja</td><td>Causas 3 y 5</td></tr>
-<tr><td>Sale con el nombre, no con el servicio</td><td>El perfil existe, pero compite débil</td><td>Causas 5 a 8</td></tr>
-<tr><td>Le sale a quien está cerca y a ti no</td><td>Es normal: la distancia cuenta</td><td>Causa 7</td></tr></tbody></table></div>
+<tr><td>No sale ni con el nombre</td><td data-label="Lo que significa">Hay un problema con el perfil</td><td data-label="Ve a">Causas 1 a 4</td></tr>
+<tr><td>Sale con el nombre, pero con datos equivocados</td><td data-label="Lo que significa">Duplicado o información vieja</td><td data-label="Ve a">Causas 3 y 5</td></tr>
+<tr><td>Sale con el nombre, no con el servicio</td><td data-label="Lo que significa">El perfil existe, pero compite débil</td><td data-label="Ve a">Causas 5 a 8</td></tr>
+<tr><td>Le sale a quien está cerca y a ti no</td><td data-label="Lo que significa">Es normal: la distancia cuenta</td><td data-label="Ve a">Causa 7</td></tr></tbody></table></div>
 <h2>Las 8 causas y cómo se arreglan</h2>
 <h3>1. Creaste el perfil, pero no lo verificaste</h3>
 <p>Entra con la cuenta de Google que lo creó y busca el aviso de verificación. Google decide el método, que puede ser un video, una llamada o un correo. Si te pide video, graba de corrido la calle, el letrero, la entrada y algo que demuestre que manejas el negocio, como abrir la puerta o usar la caja.</p>
