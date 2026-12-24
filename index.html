@@ -1413,7 +1413,7 @@
     .footer-bottom a { color: var(--dr-red-light); text-decoration: none; font-weight: 600; }
     .footer-seo-note {
       font-size: 11px;
-      color: #5a6476;
+      color: #7d879b;
       text-align: center;
       margin-top: 16px;
       padding-top: 16px;
@@ -1432,7 +1432,7 @@
     }
     .footer-tech-links a {
       font-size: 11px;
-      color: #5a6476;
+      color: #7d879b;
       text-decoration: none;
       transition: color 0.2s;
     }
@@ -1601,6 +1601,11 @@ header:has(.brand-logo){height:auto!important;min-height:var(--header-h);padding
 .gd .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.gd .cta a{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;background:#c8102e;color:#fff}.gd .cta a.o{background:#fff;color:#13203d;border:2px solid #13203d}
 @media(max-width:860px){.sv,.two{grid-template-columns:1fr}}@media(max-width:560px){.lang-bar-left{font-size:11px!important}}</style>
 <style>body,a,button{cursor:auto!important}a,button,summary,select{cursor:pointer!important}.cursor,.cursor-ring{display:none!important}</style>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
 </head>
 <body>
 
@@ -1685,7 +1690,7 @@ header:has(.brand-logo){height:auto!important;min-height:var(--header-h);padding
 
         <form
           id="hero-form">
-          <!-- Honeypot -->
+          
           <div class="hp-field" aria-hidden="true">
             <input type="text" name="_honey" tabindex="-1" autocomplete="off" />
           </div>
@@ -1720,7 +1725,7 @@ header:has(.brand-logo){height:auto!important;min-height:var(--header-h);padding
             </select>
           </div>
           <button type="submit" class="form-submit">🚀 Send — It's Free</button>
-        </form>
+        <p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
       </div>
     </div>
   </section>
@@ -1867,7 +1872,7 @@ header:has(.brand-logo){height:auto!important;min-height:var(--header-h);padding
             <textarea class="form-input" id="c-msg" name="message" rows="3" placeholder="Industry, goals, current challenges..." style="resize:vertical;"></textarea>
           </div>
           <button type="submit" class="form-submit">🚀 Send My Free Audit Request</button>
-        </form>
+        <p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
       </div>
     </div>
   </section>
@@ -1937,7 +1942,8 @@ header:has(.brand-logo){height:auto!important;min-height:var(--header-h);padding
       <a href="https://wa.me/17202496588" target="_blank" rel="noopener">WhatsApp</a>
     </div>
     
-  </footer>
+  <div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
+</footer>
 <div class="heart-row"><span class="heart" aria-hidden="true">❤</span><a href="https://eyetoad.com/" target="_blank" rel="noopener">Need a website?</a></div>
 
 
